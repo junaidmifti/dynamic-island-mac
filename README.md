@@ -49,7 +49,7 @@ If you find it any good, please [share your feedback](https://github.com/junaidm
 
 ## How to install
 
-1. Download `DynamicIsland-1.1.0.zip` from the [Releases page](https://github.com/junaidmifti/dynamic-island-mac/releases/latest) and double-click it to unzip.
+1. Download `DynamicIsland-1.1.1.zip` from the [Releases page](https://github.com/junaidmifti/dynamic-island-mac/releases/latest) and double-click it to unzip.
 2. Drag **DynamicIsland** into your **Applications** folder.
 3. Open it. macOS will say it can't check the app for malware. Click **Done**, not *Move to Trash*.
 4. Go to **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to DynamicIsland. Confirm with your password.
@@ -63,13 +63,13 @@ If you find it any good, please [share your feedback](https://github.com/junaidm
 In Terminal, run:
 
 ```
-shasum -a 256 ~/Downloads/DynamicIsland-1.1.0.zip
+shasum -a 256 ~/Downloads/DynamicIsland-1.1.1.zip
 ```
 
 It should print:
 
 ```
-dbfddd9f94cedd279a2d67383dc123d7d899626588608924f76caaf62c4339cc
+9acaa41fb304fa8054d4eec7be6c9da771bc2b1279347b109b5a805b2243b48b
 ```
 
 ## Permissions
@@ -120,6 +120,8 @@ lsof -nP -a -i -c DynamicIsland
 
 ## Known limits
 
+- The playback buttons control the app macOS treats as its current player. Another app that is playing is listed below it, and clicking it opens that app.
+- A browser reports one video at a time, even with several tabs or windows playing.
 - Now Playing, temperatures and earbud battery use unofficial methods, so a macOS or earbud update could break them.
 - Alarms can't wake a sleeping Mac. Don't rely on them for anything important.
 
