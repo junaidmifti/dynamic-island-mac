@@ -4,6 +4,14 @@ A small, private Dynamic Island for the MacBook notch. It works offline and uses
 
 **[Download the latest version](https://github.com/junaidmifti/dynamic-island-mac/releases/latest)**
 
+## About this project
+
+This is just a fun project I made for my own use. If you like it, you're welcome to use it too.
+
+I know there are better alternatives out there. I tried to make this one a bit more secure: it needs no internet access, and it uses only one small third-party component, for Now Playing.
+
+If you find it any good, please [share your feedback](https://github.com/junaidmifti/dynamic-island-mac/issues). If people find it useful, I might open source the code.
+
 ## Screenshots
 
 <table>
