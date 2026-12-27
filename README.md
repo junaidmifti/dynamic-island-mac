@@ -4,6 +4,23 @@ A small, private Dynamic Island for the MacBook notch. It works offline and uses
 
 **[Download the latest version](https://github.com/junaidmifti/dynamic-island-mac/releases/latest)**
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center" valign="top"><img src="screenshots/closed-notch.png" width="420" alt="Closed notch with album artwork on the left and equalizer bars on the right"><br>Closed, while music plays</td>
+<td align="center" valign="top"><img src="screenshots/now-playing.png" width="420" alt="Now Playing tab with song title, playback controls and progress bar"><br>Now Playing</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="screenshots/mac-stats.png" width="420" alt="Stats tab with CPU, memory, network, temperature, power and battery"><br>Mac stats and Keep Awake</td>
+<td align="center" valign="top"><img src="screenshots/headphones.png" width="420" alt="Headphones tab with left, right and case battery levels"><br>Earbud battery</td>
+</tr>
+<tr>
+<td align="center" valign="top"><img src="screenshots/timer.png" width="420" alt="Timer tab set to 25 minutes"><br>Timer</td>
+<td align="center" valign="top"><img src="screenshots/alarms.png" width="420" alt="Alarms tab set to 7:00 AM"><br>Alarms</td>
+</tr>
+</table>
+
 ## What it does
 
 - **Now Playing:** music and video from most apps, with controls, plus a line for a second app that is also playing. An eye button hides it from the notch, for example during a movie.
