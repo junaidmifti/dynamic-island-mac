@@ -6,7 +6,7 @@ A small, private Dynamic Island for the MacBook notch. It works offline and uses
 
 ## What it does
 
-- **Now Playing:** music and video from most apps, with controls, plus a line for a second app that is also playing
+- **Now Playing:** music and video from most apps, with controls, plus a line for a second app that is also playing. An eye button hides it from the notch, for example during a movie.
 - **Timer and alarms**
 - **Headphones:** connect and disconnect messages, with left, right and case battery for the soundcore P31i
 - **Next meeting:** a countdown from 10 minutes before a calendar event
@@ -44,7 +44,7 @@ shasum -a 256 ~/Downloads/DynamicIsland-1.1.0.zip
 It should print:
 
 ```
-44e488c6c53bdb95d15b889d06afc0475b7f13d76ca5d04ba3fa9b5201ff6fab
+dbfddd9f94cedd279a2d67383dc123d7d899626588608924f76caaf62c4339cc
 ```
 
 ## Permissions
