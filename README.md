@@ -104,6 +104,8 @@ Turn off **Open at login** in Settings, choose **Quit** from the menu bar icon, 
 
 ## Terms
 
-Free to download and use, with no warranty. The media component is under the BSD 3-Clause License, included in [LICENSE-mediaremote-adapter.txt](LICENSE-mediaremote-adapter.txt).
+Free to download and use, at home or at work, with no warranty. You may not sell it, modify it or re-upload it without permission; please share the link to this page instead. See [LICENSE.txt](LICENSE.txt).
+
+The source code is not published. The media component is open source under the BSD 3-Clause License, included in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 Not made or endorsed by Apple. Dynamic Island, Mac and macOS are trademarks of Apple Inc.

@@ -1,3 +1,8 @@
+Dynamic Island for Mac includes the component below, under its own licence.
+
+mediaremote-adapter
+https://github.com/ungive/mediaremote-adapter
+
 BSD 3-Clause License
 
 Copyright (c) 2025, Jonas van den Berg and contributors

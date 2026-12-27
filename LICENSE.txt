@@ -1,0 +1,15 @@
+Dynamic Island for Mac - Freeware Licence
+
+Copyright © 2026 junaidmifti. All rights reserved.
+
+You may download and use this app for free, for personal or work use. You may
+not sell it, modify it, or redistribute it without written permission.
+
+This licence covers the app only. The source code is not included, and no
+rights to it are granted.
+
+The app is provided "as is", without warranty of any kind. To the extent the
+law allows, the author is not liable for any damage arising from its use.
+
+Third-party components are covered by their own licences. See
+THIRD-PARTY-NOTICES.txt.
