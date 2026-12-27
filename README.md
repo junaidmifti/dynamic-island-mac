@@ -1,6 +1,6 @@
 # Dynamic Island for Mac
 
-A small, private Dynamic Island for the MacBook notch. It works offline and uses very little power.
+A free macOS app that turns the MacBook notch into a Dynamic Island, with music controls, a timer, alarms, earbud battery and Mac stats. It's small, private and works offline.
 
 **[Download the latest version](https://github.com/junaidmifti/dynamic-island-mac/releases/latest)**
 
